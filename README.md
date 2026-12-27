@@ -62,3 +62,4 @@ Set up SSH tunneling and saved connections on the first day, before you touch a 
 Sqlyog is a product of Webyog, Inc. Version numbers and feature availability can differ between editions and releases. Check the vendor site for current details about Ultimate 13 before relying on anything described here.
 
 <!-- m:91d56b1497 -->
+
